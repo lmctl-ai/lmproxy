@@ -2,6 +2,13 @@
 
 lmproxy embeds the Squid 7 engine (forward proxy, SSL-bump, URL and HTTP parsers) as one scriptable CLI and proxy daemon and lmscript host. Source is in `cpp/`, tests in `tests/`, SDK pins in `sdk.lock` and `squid.lock`.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmproxy
+depends_on: lmctl-ai/lmcode-cpp   # sdk.lock pin
+```
+
 ## Start here
 
 Read [durable-memory/index.md](durable-memory/index.md) first. It lists the chapters (architecture, build and test, status, open items). Then read [README.md](README.md) for usage.
